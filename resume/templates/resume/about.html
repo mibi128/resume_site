@@ -1,0 +1,91 @@
+{% extends "resume/base.html" %}
+{% load static %}
+
+{% block body_class %}about-page{% endblock %}
+
+{% block content %}
+<main class="main">
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+
+    <div class="container" data-aos="fade-up">
+      <div class="row gy-4">
+        <div class="col-lg-4 text-center">
+          <!-- Profile Image -->
+          <img src="{% static 'resume/assets/img/profile-img.jpg' %}"
+               class="img-fluid rounded-circle"
+               style="width:250px; height:250px; object-fit:cover;"
+               alt="Profile Photo">
+        </div>
+
+        <div class="col-lg-8 content">
+          <h2>Python Developer</h2>
+
+          <p class="fst-italic py-3">
+            I’m a Python Developer with an academic background in Physics and a strong interest
+            in backend development using Django, REST APIs, and database-driven applications.
+            I enjoy building clean, reliable, and scalable web systems.
+          </p>
+
+          <div class="row">
+            <div class="col-lg-6">
+              <ul>
+                <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>21 Aug 1984</span></li>
+               
+                <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+98 935 881 8325</span></li>
+                <li><i class="bi bi-chevron-right"></i> <strong>Language:</strong> <span>Persian, English</span></li>
+                <li><i class="bi bi-chevron-right"></i> <strong>Skills:</strong> 
+                  <span>Python, Django, REST API, PostgreSQL, Git, HTML & CSS</span>
+                </li>
+                <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Shiraz, Iran</span></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-6">
+              <ul>
+                <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>41</span></li>
+                <li><i class="bi bi-chevron-right"></i> 
+                  <strong>Level:</strong> <span>Entry-level / Junior Developer</span>
+                </li>
+                <li><i class="bi bi-chevron-right"></i> 
+                  <strong>Email:</strong> 
+                  <span><a href="mailto:mah.nowroozi@gmail.com">mah.nowroozi@gmail.com</a></span>
+                </li>
+                <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
+
+                <li><i class="bi bi-chevron-right"></i> 
+                  <strong>Education:</strong> 
+                  <span>
+                    M.Sc. in Physics<br>
+                    B.Sc. in Physics
+                  </span>
+                </li>
+
+                <li><i class="bi bi-chevron-right"></i> 
+                  <strong>GitHub:</strong> 
+                  <span><a href="https://github.com/⭐your-username⭐" target="_blank">
+                    github.com/⭐your-username⭐
+                  </a></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="py-3">
+            I am passionate about learning new technologies in backend development, 
+            writing clean and maintainable code, and improving my skills as I work 
+            on real-world projects. This resume website is one of my practical Django projects.
+          </p>
+
+        </div>
+      </div>
+    </div>
+
+  </section><!-- /About Section -->
+
+  {% comment %} Testimonials Section left unchanged {% endcomment %}
+  {{ block.super }}
+
+</main>
+{% endblock %}
